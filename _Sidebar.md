@@ -1,1 +1,1 @@
-Databricks[Databricks](https://community.cloud.databricks.com/?o=2595350217070916#notebook/3845734723401256/command/3845734723401267)
+[Databricks](https://community.cloud.databricks.com/?o=2595350217070916#notebook/3845734723401256/command/3845734723401267)
