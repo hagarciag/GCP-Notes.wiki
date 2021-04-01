@@ -1,16 +1,24 @@
-# Chapter 1 Selecting Appropriate Storage Technologies 1
+# Selecting Appropriate Storage Technologies
 
 ## Stages of data lifecycle: ingestion, storage, process and analyze, and explore and visualize.
 
-## Technical Aspects of Data: Volume, Velocity, Variation, Access, and Security.
+## Technical Aspects of Data:
+### Volume
+| **Cloud Storage** | **Cloud BigTable** |
+| -- | -- |
+| Individual element in cloud storage up to _5 TB_.<br/> No limit in read or write operations. | Store up to 8 TB per node when using HDD (hard disk drives).<br/>It can store up to 2.5 TB per node when using SSD.<br/>*  Each bigtable instance can have up to 1000 tables. |
+
+
+, Velocity, Variation, Access, and Security.
 
 Limits
 
-Individual element in cloud storage up to 5 TB. No limit in read or write operations.
+Cloud Storage, are designed to store large volumes of data, including petabyte scales,
+whereas others are limited to smaller volumes.
+BigQuery, the managed data warehouse and analytics database.
+Cloud Bigtable, which is used for telemetry data and large-volume analytics applications.
 
-Cloud Bigtable, which is used for telemetry data and large-volume analytics applications, can store up to 8 TB per node when using hard disk drives, and it can store up to 2.5 TB per node when using S
 
-Each bigtable instance can have up to 1000 tables.
 
 
 
